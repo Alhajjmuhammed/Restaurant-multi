@@ -1,0 +1,90 @@
+Order Workflow:
+pending → confirmed → preparing → ready → served
+                   ↘ cancelled
+
+#########################################################################
+
+Administrator (System Admin)
+├── Owner (Restaurant Owner)
+    ├── Customer Care
+    ├── Kitchen Staff
+    ├── Cashier
+    └── Customer
+
+##########################################################################
+COMMENT
+ERROR -> OWN RESTAURANT MANAGE USER
+REMOVE CUSTOMER IN STAF
+ADD SIDE BAR OR TAB FOR CUSOMER
+
+COMPLETE TASK
+-Staff Management
+*Category
+*Product-
+-Table
+*Orders
+-Restaurants
+-Statistic
+Statistic-
+*Profile
+
+http://127.0.0.1:8000/digital-contracts/background-removal-demo/
+Admin Panel => Client name
+
+add category and product as cvs file
+
+Cashier ,
+
+track order -> filter using table number , paybill (pay pill (tick product for pay), cancel order, void transaction, split bill)
+
+owner_managers 
+
+=== Creating Multi-Tenant Test Data ===
+
+Owner A (Taste of Italy)
+Login: username=owner_a, password=password123
+Staff: Marco (kitchen), Sofia (customer care)
+Customers: John Doe
+Sees: Only Taste of Italy's tables, menu, orders, staff
+Owner B (Spice Garden)
+Login: username=owner_b, password=password123
+Staff: Raj (kitchen), Priya (customer care)
+Customers: Jane Wilson
+Sees: Only Spice Garden's tables, menu, orders, staff
+
+
+
+
+#########################################################################################################################################################################################
+
+
+main_category -> name,
+sub_category -> main_category, name
+table_info-> tbl_no
+products -> important attribute, main_category, sub_category, available_in_stock, price
+roles
+users -> attr information,roles
+
+Orders -> table_info, products, OrderBy, confirmedBy, payment(null,amount*total_order),total_product, status(pending,confirm,cancel), reason_if_cancel 
+
+
+i want to create restaurant-ordering-system which have users administrator, customer care, customer, owner and kitchen flow -> owner can add product view all order also and add customer_care and kitchenand customer care or customer can order but first it must enter table number to know which tablekitchen is responsible for confirm, cancel, but default order will be pendingadministrator is admin of the systemsample tablemain_category -> name,sub_category -> main_category, nametable_info-> tbl_noproducts -> important attribute, main_category, sub_category, available_in_stock, pricerolesusers -> attr information,rolesOrders -> table_info, products, OrderBy, confirmedBy, payment(null,amount*total_order),total_product, status(pending,confirm,cancel), reason_if_cancel 
+use bootsrap five please with Django
+
+
+main category
+  food
+  beverage
+  others
+sub -category
+  food->pizza, main, 
+
+
+enter tb no -> menu
+
+each owner must be see their relative information, so each customer and customer care must be assigned to owner and will be fetched to associate owner, each owner must handle their user and if possible we should user another way to register owner
+
+OrderTbl
+id, tableID, productID, OrderBy, confirmedBy, payment(null,amount*total_order),total_product, status(pending,confirm,cancel), reason_if_cancel
+
+
